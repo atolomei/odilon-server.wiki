@@ -71,46 +71,47 @@ sudo vi /etc/systemd/system/odilon.service
 
 Copy & paste this content into odilon.service
 
-[Unit]
-Description=Odilon
-Documentation=https://odilon.io
-Wants=network-online.target
-After=network-online.target
+`[Unit]`
+`Description=Odilon`
+`Documentation=https://odilon.io`
+`Wants=network-online.target`
+`After=network-online.target`
 
-[Service]
-# Environment must define the variable ODILON_HOME pointing to the installation directory
-Environment="ODILON_HOME=/opt/odilon"
+`[Service]`
+`# Environment must define the variable ODILON_HOME pointing to the installation directory`
+`Environment="ODILON_HOME=/opt/odilon"`
 
-# ExecStart must point to startup script 
-ExecStart=/opt/odilon/bin/start-service.sh
+`# ExecStart must point to startup script `
+`ExecStart=/opt/odilon/bin/start-service.sh`
 
-# WorkingDirectory must point to the installation directory
-WorkingDirectory=/opt/odilon
+`# WorkingDirectory must point to the installation directory`
+`WorkingDirectory=/opt/odilon`
 
-User=odilon
-Group=odilon
+`User=odilon`
+`Group=odilon`
 
-PermissionsStartOnly=true
+`PermissionsStartOnly=true`
 
-# Let systemd restart this service only if it has ended with the clean exit code or signal.
-Restart=on-success
+`# Let systemd restart this service only if it has ended with the clean exit code or signal.`
+`Restart=on-success`
 
-StandardOutput=journal
-StandardError=inherit
+`StandardOutput=journal`
+`StandardError=inherit`
 
-# Specifies the maximum file descriptor number that can be opened by this process
-LimitNOFILE=65536
+`# Specifies the maximum file descriptor number that can be opened by this process`
+`LimitNOFILE=65536`
 
-# Disable timeout logic and wait until process is stopped
-TimeoutStopSec=0
+`# Disable timeout logic and wait until process is stopped`
+`TimeoutStopSec=0`
 
-# SIGTERM signal is used to stop Odilon
-KillSignal=SIGTERM
-SendSIGKILL=no
-SuccessExitStatus=0
+`# SIGTERM signal is used to stop Odilon`
+`KillSignal=SIGTERM`
+`SendSIGKILL=no`
+`SuccessExitStatus=0`
 
-[Install]
-WantedBy=multi-user.target
+`[Install]`
+`WantedBy=multi-user.target`
+
 
 Register the Linux service and start
 
