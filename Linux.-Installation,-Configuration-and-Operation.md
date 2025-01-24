@@ -1,4 +1,4 @@
-Installation
+## Installation
 The following example will install
 the server in /opt/odilon
 and data in /opt/odilon-data
@@ -21,7 +21,7 @@ sudo chown -R odilon:odilon /opt/odilon-data
 sudo chmod u+rwx /opt/odilon-data
 sudo chmod og-rwx /opt/odilon-data
 
-Directories
+## Directories
 app/
 A self-contained Odilon server.
 
@@ -38,7 +38,7 @@ logs/
 logs directories
 
 
-Configuration
+## Configuration
 The next steps are
 configure Odilon parameters in ./config/odilon.properties
 configure the Java JVM runtime parameters in ./bin/config.sh
@@ -53,7 +53,6 @@ Sample properties file:
 
 
 A bare minimum odilon.properties file could look something like this:
-
 	
 server.port=9234
 accessKey=odilon
@@ -61,17 +60,16 @@ secretKey=odilon
 redundancyLevel=RAID 0
 dataStorage=/opt/odilon-data/drive0
 
-config.sh
+**config.sh**
 The file ./bin/config.sh contains parameters required by the Java JVM.
 Normally is is not required to edit anything on that file, but you may need to edit the JAVA_HOME parameter and point it to the Java 17+ home directory on your server.
 
-Linux service
+## Linux service
 The final step is to set up the Linux service to start up and shutdown Odilon.
 
 sudo vi /etc/systemd/system/odilon.service
 
 Copy & paste this content into odilon.service
-
 
 [Unit]
 Description=Odilon
@@ -143,8 +141,7 @@ sudo curl -u odilon:odilon localhost:9234/info
 
 [Example screenshot -> curl /info](https://odilon.io/images/curl.png)
 
-
-Startup and Shutdown
+## Startup and Shutdown
 Once you registered Odilon as a service
 
 systemctl start odilon to startup the server
