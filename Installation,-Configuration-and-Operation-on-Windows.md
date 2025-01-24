@@ -28,11 +28,11 @@ This is where you can set up server port and credentials (port, accessKey, Secre
 
 A bare minimum odilon.properties file could look something like this:
 	
-`server.port=9234
-accessKey=odilon
-secretKey=odilon
-redundancyLevel=RAID 0
-dataStorage=c:\odilon-data\drive0`
+ server.port=9234    
+ accessKey=odilon
+ secretKey=odilon
+ redundancyLevel=RAID 0
+ dataStorage=c:\odilon-data\drive0
 							
 ## Java parameters
 Optionally you can also edit standard JVM parameters in file _.\bin\setvars.bat_
