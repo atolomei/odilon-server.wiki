@@ -28,11 +28,11 @@ This is where you can set up server port and credentials (port, accessKey, Secre
 
 A bare minimum odilon.properties file could look something like this:
 	
-`server.port=9234`
-`accessKey=odilon`
-`secretKey=odilon`
-`redundancyLevel=RAID 0`
-`dataStorage=c:\odilon-data\drive0`
+`server.port=9234
+accessKey=odilon
+secretKey=odilon
+redundancyLevel=RAID 0
+dataStorage=c:\odilon-data\drive0`
 							
 ## Java parameters
 Optionally you can also edit standard JVM parameters in file _.\bin\setvars.bat_
@@ -45,10 +45,12 @@ Optionally you can also edit standard JVM parameters in file _.\bin\setvars.bat_
 
 Checking the info page
 Odilon Server comes with an embedded web server.
-Point your web browser to _http://127.0.0.1:9234/info_ to ensure your server has started successfully.
+Point your web browser to: _http://127.0.0.1:9234/info_ 
+to ensure your server has started successfully.
 
 [See sample info page](https://odilon.io/images/odilon-info.png)
 
-You can also check the server metrics at _http://127.0.0.1:9234/metricsinformal_
+You can also check the server metrics at:
+ _http://127.0.0.1:9234/metricsinformal_
 
 [See sample metrics page](https://odilon.io/images/odilon-metrics.png)
