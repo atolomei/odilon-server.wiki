@@ -23,8 +23,7 @@ logs directories
 Odilon configuration is done in file _./config/odilon.properties_
 This is where you can set up server port and credentials (port, accessKey, SecretKey), and data storage (RAID level, data storage directories), and other parameters
 
-**Sample properties file:**
-[odilon.properties](https://odilon.io/resources/odilon.properties)
+Sample properties file: [odilon.properties](https://odilon.io/resources/odilon.properties)
 
 A bare minimum odilon.properties file could look something like this:
 	
