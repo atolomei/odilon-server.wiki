@@ -45,6 +45,6 @@ rekey-encryption.bat -m masterkey
 Example (Windows):
 ```script
 .\rekey-encryption.bat -m 663480aab0a93a1459d91a649cf12408
-``
+```
 
 The script will generate a new encryption.key that has to be added into the odilon.properties file, replacing the old encryption.key.
