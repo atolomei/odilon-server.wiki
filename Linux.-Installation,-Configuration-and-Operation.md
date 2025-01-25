@@ -3,23 +3,29 @@ The following example will install
 the server in /opt/odilon
 and data in /opt/odilon-data
 
+```java
 cd /opt
 sudo wget http://odilon.io/resources/odilon-server-1.12.tar.gz
+```
+
 
 Create Linux user odilon and extract the server
 
-udo useradd -s /sbin/nologin -d /opt/odilon odilon
+```java
+sudo useradd -s /sbin/nologin -d /opt/odilon odilon
 sudo chown -R odilon:odilon /opt/odilon-server-1.12.tar.gz
 sudo tar xvf /opt/odilon-server-1.12.tar.gz
 sudo chown -R odilon:odilon /opt/odilon
+```
 							
 Create data directory
 
-
+```java
 sudo mkdir -p /opt/odilon-data
 sudo chown -R odilon:odilon /opt/odilon-data
 sudo chmod u+rwx /opt/odilon-data
 sudo chmod og-rwx /opt/odilon-data
+```
 
 ## Directories
 app/
