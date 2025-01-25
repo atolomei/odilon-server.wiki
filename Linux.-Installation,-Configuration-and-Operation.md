@@ -47,8 +47,7 @@ logs directories
 ## Configuration
 The next steps are
 configure Odilon parameters in **./config/odilon.properties**
-Optionally configure the Java JVM runtime parameters in ./bin/config.sh
-and finally register Odilon as a Linux service.
+and register Odilon as a Linux service.
 
 ### Odilon.properties
 Odilon configuration is defined in file ./config/odilon.properties
@@ -56,7 +55,6 @@ This is where you can set up server url and credentials (url, port, accessKey, S
 
 Sample properties file:
 [odilon.properties](https://odilon.io/resources/odilon.properties)
-
 
 A bare minimum odilon.properties file could look something like this:
 	
@@ -67,9 +65,8 @@ secretKey=odilon
 redundancyLevel=RAID 0
 dataStorage=/opt/odilon-data/drive0
 ```
-
 **config.sh**
-The file ./bin/config.sh contains parameters required by the Java JVM.
+The file **./bin/config.sh** contains parameters required by the Java JVM.
 Normally is is not required to edit anything on that file, but you may need to edit the JAVA_HOME parameter and point it to the Java 17+ home directory on your server.
 
 ## Linux service
@@ -136,7 +133,6 @@ sudo systemctl daemon-reload
 # Start odilon
 sudo systemctl start odilon
 ```
-
 If there are errors you can check startup.log and odilon.log (default dir is /opt/odilon/logs)
 ando also check the service status using systemctl or curl to print the /info page.
 
@@ -152,10 +148,9 @@ sudo systemctl status odilon
 
 sudo curl -u odilon:odilon localhost:9234/info
 ```
+[Example Odilon status web page screenshot -> systemctl status odilon](https://odilon.io/images/status-odilon.png)
 
-[Example screenshot -> systemctl status odilon](https://odilon.io/images/status-odilon.png)
-
-[Example screenshot -> curl /info](https://odilon.io/images/curl.png)
+[Example Odilon status console screenshot -> curl /info](https://odilon.io/images/curl.png)
 
 ## Startup and Shutdown
 Once you registered Odilon as a service
