@@ -42,9 +42,15 @@ server.ssl.enabled=true
 ```
 
 ## Checking the server is using HTTPS
-After starting the server the console will show whether it is configured to use http or https (in the screenshot: Https -> yes)
+After starting the server the console will show whether it is configured to use http or https 
 
-You can also check the server's info at https://localhost:9234/info
+[in the screenshot: Https -> yes](https://odilon.io/images/odilon-https.png)
+
+You can also check the server's info: 
+
+```
+sudo curl -u odilon:odilon localhost:9234/info
+```
 
 ## Client configuration
 The client connection will fail if it tries to connect via http and the server is set up to accept only https connections.
