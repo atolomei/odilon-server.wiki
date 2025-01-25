@@ -28,20 +28,24 @@ This is where you can set up server port and credentials (port, accessKey, Secre
 
 A bare minimum odilon.properties file could look something like this:
 	
+```java
  server.port=9234    
  accessKey=odilon
  secretKey=odilon
  redundancyLevel=RAID 0
  dataStorage=c:\odilon-data\drive0
+```
 							
 ## Java parameters
 Optionally you can also edit standard JVM parameters in file _.\bin\setvars.bat_
 
 ## Startup and Shutdown
-`cd bin`
-`.\start.bat to startup the server`
-`.\check.bat check if the server is running`
-`.\stop.bat to shutdown the server`
+```shell
+cd bin
+.\start.bat to startup the server
+.\check.bat check if the server is running
+.\stop.bat to shutdown the server
+```
 
 Checking the info page
 Odilon Server comes with an embedded web server.
