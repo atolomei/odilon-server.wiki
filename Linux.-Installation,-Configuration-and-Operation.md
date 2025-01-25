@@ -144,11 +144,12 @@ ando also check the service status using systemctl or curl to print the /info pa
 # check status of the service
 sudo systemctl status odilon
 ```
+
+```java
 # the following command should display the info page in the console
 # odilon default server (localhost) port (9234) and credentials (accessKey: odilon, secretKey:odilon)
 # these parameters can be edited in /config/odilon.properties
 
-```java
 sudo curl -u odilon:odilon localhost:9234/info
 ```
 
