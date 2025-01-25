@@ -169,7 +169,8 @@ systemctl status odilon check if the server status
 Checking the info page
 Odilon Server comes with an embedded web server.
 Point your web browser to 
-http://127.0.0.1:9234/info
+http://127.0.0.1:9234/info 
+
 to ensure your server has started successfully.
 
 Example:
