@@ -46,7 +46,7 @@ logs directories
 
 ## Configuration
 The next steps are
-configure Odilon parameters in ./config/odilon.properties
+configure Odilon parameters in **./config/odilon.properties**
 Optionally configure the Java JVM runtime parameters in ./bin/config.sh
 and finally register Odilon as a Linux service.
 
