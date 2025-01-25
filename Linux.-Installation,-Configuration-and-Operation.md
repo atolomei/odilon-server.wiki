@@ -3,7 +3,7 @@ The following example will install
 the server in /opt/odilon
 and data in /opt/odilon-data
 
-```java
+```bash
 cd /opt
 sudo wget http://odilon.io/resources/odilon-server-1.12.tar.gz
 ```
