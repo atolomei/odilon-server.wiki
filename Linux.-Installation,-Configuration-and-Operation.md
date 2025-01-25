@@ -11,7 +11,7 @@ sudo wget http://odilon.io/resources/odilon-server-1.12.tar.gz
 
 Create Linux user odilon and extract the server
 
-```java
+```bash
 sudo useradd -s /sbin/nologin -d /opt/odilon odilon
 sudo chown -R odilon:odilon /opt/odilon-server-1.12.tar.gz
 sudo tar xvf /opt/odilon-server-1.12.tar.gz
