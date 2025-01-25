@@ -1,3 +1,5 @@
+[Download](https://odilon.io/#download)
+
 [Odilon SDK Javadoc](https://odilon.io/javadoc/index.html)
 
 [Odilon installer for Windows - YouTube video (2 min)](https://youtu.be/irR_Eeq3I-I?si=74nZnUh4mxNW3F7R)
