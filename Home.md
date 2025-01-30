@@ -27,3 +27,8 @@ It is small and easy to integrate (the whole server is one binary executable), o
 				<li> Developed in Java, the server requires Java 17+ (uses <a href="https://spring.io/projects/spring-boot">Spring Boot</a>, <a href="https://square.github.io/okhttp/">OkHttp</a>, <a href="https://github.com/FasterXML/jackson">Jackson</a>, <a href="https://github.com/ben-manes/caffeine">Caffeine</a>, <a href="https://metrics.dropwizard.io/4.2.0/">Metrics</a>, among others) </li>
 				</ul>
 				</p>
+
+
+
+## Installation and Configuration
+[Windows. Installation](https://github.com/atolomei/odilon-server/wiki/1.-Windows.-Installation,-Configuration-and-Operation)
