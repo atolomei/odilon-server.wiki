@@ -44,3 +44,7 @@ It is small and easy to integrate (the whole server is one binary executable), o
 [Master Standby replication](https://github.com/atolomei/odilon-server/wiki/6.-Master-%E2%80%90-Standby-replication)
 
 
+## Software architectura
+
+[Software architectura](https://github.com/atolomei/odilon-server/wiki/7.-Software-Architecture)
+
