@@ -50,5 +50,5 @@ It is small and easy to integrate (the whole server is one binary executable), o
 
 [Software architecture](https://github.com/atolomei/odilon-server/wiki/7.-Software-Architecture)
 
-
+[Odilon Java SDK Javadoc](https://odilon.io/javadoc/index.html)
 
