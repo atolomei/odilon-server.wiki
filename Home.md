@@ -36,3 +36,11 @@ It is small and easy to integrate (the whole server is one binary executable), o
 [Linux installation](https://github.com/atolomei/odilon-server/wiki/2.-Linux.-Installation,-Configuration-and-Operation)
 
 [Encryption](https://github.com/atolomei/odilon-server/wiki/3.-Encryption)
+
+[Version Control](https://github.com/atolomei/odilon-server/wiki/4.-Version-Control)
+
+[HTTPS](https://github.com/atolomei/odilon-server/wiki/5.-Configuring-HTTPS)
+
+[Master Standby replication](https://github.com/atolomei/odilon-server/wiki/6.-Master-%E2%80%90-Standby-replication)
+
+
