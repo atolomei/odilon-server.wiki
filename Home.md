@@ -32,4 +32,7 @@ It is small and easy to integrate (the whole server is one binary executable), o
 
 ## Installation and Configuration
 [Windows. Installation](https://github.com/atolomei/odilon-server/wiki/1.-Windows.-Installation,-Configuration-and-Operation)
+
 [Linux installation](https://github.com/atolomei/odilon-server/wiki/2.-Linux.-Installation,-Configuration-and-Operation)
+
+[Encryption](https://github.com/atolomei/odilon-server/wiki/3.-Encryption)
